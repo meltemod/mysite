@@ -10,7 +10,8 @@
 <style>
 :root{--bg:#0f1f1d;--surface:#162b28;--surface-alt:#1c3531;--text:#e8ede9;--text-muted:#8fa89e;--accent:#d4a843;--teal:#2dd4a8;--teal-dim:rgba(45,212,168,0.12);--border:rgba(255,255,255,0.08);--radius:12px;color-scheme:dark}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-*{margin:0;padding:0;box-sizing:border-box}html{height:100%}body{font-family:'Roboto',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.5;padding:0 0 100px;-webkit-font-smoothing:antialiased}
+*{margin:0;padding:0;box-sizing:border-box}html{height:100%}.l1{color:#4285f4}.l2{color:#ea4335}.l3{color:#fbbc04}.l4{color:#4285f4}.l5{color:#34a853}.l6{color:#ea4335}
+body{font-family:'Roboto',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.5;padding:0 0 100px;-webkit-font-smoothing:antialiased}
 .header{background:linear-gradient(135deg,#1a3d36,#0f1f1d);padding:24px 20px 20px;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}.header h1{font-size:20px;font-weight:700;letter-spacing:-.3px;display:flex;align-items:center;gap:8px}.header h1 span{color:var(--accent)}.header .sub{font-size:13px;color:var(--text-muted);margin-top:4px}
 .tabs{display:flex;gap:4px;padding:12px 16px;overflow-x:auto;scroll-snap-type:x mandatory;background:var(--bg);border-bottom:1px solid var(--border);position:sticky;top:76px;z-index:99;-webkit-overflow-scrolling:touch}.tabs::-webkit-scrollbar{display:none}.tab{flex-shrink:0;scroll-snap-align:start;padding:8px 16px;border-radius:20px;font-size:13px;font-weight:500;background:var(--surface);color:var(--text-muted);border:none;cursor:pointer;transition:all .2s}.tab.active{background:var(--accent);color:#0f1f1d;font-weight:600}
 .section{display:none;padding:16px}.section.active{display:block}
@@ -31,7 +32,7 @@
 </style>
 </head>
 <body>
-<div class="header"><h1>DevFest <span>İzmir</span> '26</h1><div class="sub">5 Aralık · Tepekule · Networking Rehberi</div></div>
+<div class="header"><h1><span class="l1">D</span><span class="l2">e</span><span class="l3">v</span><span class="l4">F</span><span class="l5">e</span><span class="l6">s</span><span class="l1">t</span> <span>İzmir</span> '26</h1><div class="sub">5 Aralık · Tepekule · Networking Rehberi</div></div>
 <div class="tabs" id="tabs">
 <button class="tab active" data-tab="program">Rotam <span class="rotam-count" id="rotamCount"></span></button>
 <button class="tab" data-tab="full">Full Program</button>
